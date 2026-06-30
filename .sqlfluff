@@ -1,0 +1,22 @@
+[sqlfluff]
+dialect = duckdb
+templater = dbt
+indent_unit = space
+tab_space_size = 4
+max_line_length = 0
+ignore_templated_areas = False
+exclude_rules = CP01,CP02,CP03,LT05,RF02
+
+[sqlfluff:templater:dbt]
+apply_dbt_builtins = True
+
+[sqlfluff:indentation]
+indented_ctes = False
+indented_joins = False
+template_blocks_indent = True
+implicit_indents = allow
+
+[sqlfluff:layout:type:comma]
+line_position = leading
+spacing_before = touch
+spacing_after = single
